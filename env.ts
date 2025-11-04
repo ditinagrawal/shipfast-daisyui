@@ -6,6 +6,13 @@ export const env = createEnv({
     DATABASE_URL: z.url(),
     BETTER_AUTH_SECRET: z.string(),
     BETTER_AUTH_URL: z.url(),
+    GITHUB_CLIENT_ID: z.string(),
+    GITHUB_CLIENT_SECRET: z.string(),
+    SMTP_HOST: z.string(),
+    SMTP_PORT: z.coerce.number(),
+    SMTP_SECURE: z.coerce.boolean(),
+    EMAIL_USER: z.string(),
+    EMAIL_PASSWORD: z.string(),
   },
   client: {
     NEXT_PUBLIC_APP_URL: z.url(),
