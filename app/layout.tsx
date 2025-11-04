@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Noto_Sans } from "next/font/google";
 
 import NextTopLoader from "nextjs-toploader";
+import { Toaster } from "react-hot-toast";
 
 import "./globals.css";
 
@@ -35,6 +36,7 @@ export default function RootLayout({
           shadow="0 0 10px #2563eb,0 0 5px #2563eb"
         />
         {children}
+        <Toaster />
       </body>
     </html>
   );
