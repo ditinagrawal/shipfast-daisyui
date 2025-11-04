@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Noto_Sans } from "next/font/google";
 
+import NextTopLoader from "nextjs-toploader";
+
 import "./globals.css";
 
 const notoSans = Noto_Sans({
@@ -20,7 +22,20 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" data-theme="emerald">
-      <body className={`${notoSans.className} antialiased`}>{children}</body>
+      <body className={`${notoSans.className} antialiased`}>
+        <NextTopLoader
+          color="#2563eb"
+          initialPosition={0.08}
+          crawlSpeed={200}
+          height={3}
+          crawl={true}
+          showSpinner={false}
+          easing="ease"
+          speed={300}
+          shadow="0 0 10px #2563eb,0 0 5px #2563eb"
+        />
+        {children}
+      </body>
     </html>
   );
 }
